@@ -1,0 +1,48 @@
+CARTIFY - SHORT PROJECT DOCUMENTATION
+=====================================
+
+Project type:
+Full-stack e-commerce website with a customer storefront and admin panel.
+
+Project status:
+This project is NOT live or deployed anywhere. It is currently available only for local development and testing.
+
+Main technologies:
+- Frontend: React, Vite, React Router and Axios
+- Backend: Node.js and Express
+- Database: MongoDB
+- Authentication: JWT and bcrypt
+- Image uploads: Cloudinary
+
+Main features:
+- Customer registration and login
+- Product browsing, search and sorting
+- Product details, reviews and ratings
+- Shopping cart and cash-on-delivery checkout
+- Wishlist and order tracking
+- Admin dashboard
+- Product and category management
+- Order and customer management
+
+How to run locally:
+1. Start MongoDB.
+2. Open the backend folder and create `.env` from `.env.example`.
+3. Add MongoDB, JWT and Cloudinary credentials to `.env`.
+4. Run in the backend folder:
+   npm install
+   npm run dev
+5. Open another terminal in the frontend folder and run:
+   npm install
+   npm run dev
+
+Local URLs:
+- Storefront: http://localhost:5173
+- Admin panel: http://localhost:5173/admin
+- Backend API: http://localhost:5000
+
+Admin account:
+Set ADMIN_EMAIL and ADMIN_PASSWORD in backend/.env, then run:
+   npm run seed:admin
+
+Important note:
+The application is not hosted on any live website or production server. It must be run locally with MongoDB and the backend API.
